@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurum Sport Fitness | Tu gimnasio en Caravaca</title>
+  <meta
+    name="description"
+    content="Aurum Sport Fitness, tu gimnasio en Caravaca. Entrenamientos personalizados, clases variadas, amplias instalaciones, merchandising y contacto directo."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <style>
+    :root {
+      --bg: #0b0b0b;
+      --panel: #131313;
+      --panel-soft: #1b1b1b;
+      --line: rgba(255, 255, 255, 0.1);
+      --text: #f5f5f3;
+      --muted: #b4b4ad;
+      --accent: #f0d049;
+      --accent-soft: #fff29d;
+      --danger: #ff5a36;
+      --max: 1180px;
+      --radius: 26px;
+      --shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      font-family: "Barlow", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(240, 208, 73, 0.1), transparent 28%),
+        radial-gradient(circle at 85% 15%, rgba(255, 90, 54, 0.08), transparent 20%),
+        linear-gradient(180deg, #0b0b0b 0%, #101010 100%);
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.4), transparent 92%);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(calc(100% - 2rem), var(--max));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(16px);
+      background: rgba(11, 11, 11, 0.74);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      text-transform: uppercase;
+    }
+
+    .brand-logo {
+      width: 4.2rem;
+      height: 4.2rem;
+      flex: 0 0 auto;
+      filter: drop-shadow(0 8px 18px rgba(183, 134, 11, 0.18));
+    }
+
+    .brand-logo svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .brand-copy strong,
+    .marquee span,
+    .eyebrow,
+    .section-label,
+    .kicker {
+      font-family: "Bebas Neue", sans-serif;
+      letter-spacing: 0.08em;
+    }
+
+    .brand-copy strong {
+      display: block;
+      font-size: 1.5rem;
+      line-height: 0.9;
+    }
+
+    .brand-copy small {
+      color: var(--muted);
+      letter-spacing: 0.12em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.4rem;
+      color: var(--muted);
+      font-size: 0.96rem;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.95rem 1.35rem;
+      border-radius: 999px;
+      border: 0;
+      font-weight: 800;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .button-primary {
+      color: #0b0b0b;
+      background: linear-gradient(135deg, var(--accent-soft), var(--accent));
+      box-shadow: 0 16px 40px rgba(240, 208, 73, 0.2);
+    }
+
+    .logo-mark {
+      width: 100%;
+      height: 100%;
+    }
+
+    .logo-stroke {
+      fill: none;
+      stroke: #b7860b;
+      stroke-width: 7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .logo-a {
+      fill: none;
+      stroke: #b7860b;
+      stroke-width: 8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .logo-text {
+      fill: #b7860b;
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    .button-secondary {
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .hero {
+      padding: 2.25rem 0 2rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 1rem;
+    }
+
+    .hero-copy,
+    .hero-visual,
+    .strip,
+    .feature,
+    .story,
+    .contact-copy,
+    .contact-card,
+    .form-card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.03);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero-copy {
+      padding: 2rem;
+      position: relative;
+      background:
+        linear-gradient(135deg, rgba(240, 208, 73, 0.08), transparent 34%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02));
+    }
+
+    .eyebrow,
+    .section-label,
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      color: var(--accent);
+      font-size: 0.9rem;
+      text-transform: uppercase;
+    }
+
+    .hero h1,
+    .section h2,
+    .form-card h2,
+    .hero-stat strong,
+    .price strong {
+      margin: 0;
+      font-family: "Bebas Neue", sans-serif;
+      text-transform: uppercase;
+      line-height: 0.92;
+      letter-spacing: 0.03em;
+    }
+
+    .hero h1 {
+      margin-top: 0.8rem;
+      font-size: clamp(4rem, 10vw, 8rem);
+      max-width: 8ch;
+    }
+
+    .hero p,
+    .section-intro,
+    .feature p,
+    .story p,
+    .contact-copy p,
+    .contact-item span,
+    .footer p {
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .hero p {
+      max-width: 58ch;
+      margin: 1rem 0 0;
+      font-size: 1.05rem;
+    }
+
+    .hero-actions,
+    .story-actions,
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 1.5rem;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.8rem;
+      margin-top: 1.7rem;
+    }
+
+    .hero-stat {
+      padding: 1rem;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-size: 1.7rem;
+      color: var(--accent-soft);
+    }
+
+    .hero-visual {
+      min-height: 100%;
+      display: grid;
+      grid-template-rows: 1fr auto;
+      background:
+        linear-gradient(180deg, rgba(11, 11, 11, 0.2), rgba(11, 11, 11, 0.94)),
+        url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80") center/cover;
+      position: relative;
+    }
+
+    .hero-visual::before {
+      content: "SPORT CLUB";
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      font-family: "Bebas Neue", sans-serif;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      color: rgba(255, 255, 255, 0.08);
+      letter-spacing: 0.12em;
+    }
+
+    .visual-top {
+      display: flex;
+      align-items: start;
+      justify-content: space-between;
+      padding: 1.25rem;
+    }
+
+    .tag,
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      padding: 0.45rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      font-weight: 800;
+    }
+
+    .tag {
+      color: #0b0b0b;
+      background: var(--accent);
+    }
+
+    .pill {
+      background: rgba(11, 11, 11, 0.58);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .visual-card {
+      margin: 1rem;
+      padding: 1.25rem;
+      border-radius: 24px;
+      background: rgba(11, 11, 11, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .visual-card h3 {
+      margin: 0;
+      font-size: 1.8rem;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    .visual-card p {
+      margin: 0.8rem 0 0;
+      color: rgba(245, 245, 243, 0.82);
+      line-height: 1.7;
+    }
+
+    .marquee {
+      margin-top: 1rem;
+      padding: 0.9rem 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 2rem;
+      width: max-content;
+      animation: move 24s linear infinite;
+    }
+
+    .marquee span {
+      font-size: 1.6rem;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+
+    @keyframes move {
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    .section {
+      padding: 2rem 0;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .section h2 {
+      font-size: clamp(3rem, 8vw, 5.5rem);
+      max-width: 8ch;
+    }
+
+    .form-card h2 {
+      font-size: clamp(2.6rem, 7vw, 4.4rem);
+      max-width: 8ch;
+    }
+
+    .section-intro {
+      max-width: 44ch;
+    }
+
+    .feed-grid,
+    .story-grid,
+    .contact-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .feed-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .strip {
+      min-height: 24rem;
+      position: relative;
+      display: flex;
+      align-items: end;
+      padding: 1.25rem;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .strip::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(11, 11, 11, 0.08), rgba(11, 11, 11, 0.92));
+    }
+
+    .strip-copy {
+      position: relative;
+      z-index: 1;
+    }
+
+    .strip h3,
+    .feature h3,
+    .story h3,
+    .contact-copy h3 {
+      margin: 0.65rem 0 0;
+      font-size: 1.8rem;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    .strip p {
+      margin: 0.7rem 0 0;
+      color: rgba(245, 245, 243, 0.82);
+      line-height: 1.65;
+      max-width: 26ch;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .feature {
+      padding: 1.5rem;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01)),
+        linear-gradient(180deg, rgba(240, 208, 73, 0.05), transparent 40%);
+    }
+
+    .feature-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-top: 1rem;
+    }
+
+    .story-grid,
+    .contact-grid {
+      grid-template-columns: 1.05fr 0.95fr;
+    }
+
+    .story,
+    .contact-copy,
+    .contact-card,
+    .form-card {
+      padding: 1.75rem;
+    }
+
+    .story {
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02)),
+        radial-gradient(circle at top right, rgba(240, 208, 73, 0.12), transparent 35%);
+    }
+
+    .quote {
+      margin-top: 1.4rem;
+      padding: 1.15rem 1.2rem;
+      border-left: 4px solid var(--accent);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .quote strong {
+      display: block;
+      margin-top: 0.55rem;
+      color: var(--accent-soft);
+      text-transform: uppercase;
+      font-size: 0.95rem;
+    }
+
+    .price-board {
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    .price {
+      padding: 1rem 1.1rem;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .price strong {
+      display: block;
+      margin-top: 0.45rem;
+      font-size: 2rem;
+      color: var(--accent);
+    }
+
+    .contact-copy {
+      background:
+        linear-gradient(135deg, rgba(240, 208, 73, 0.1), transparent 30%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02));
+    }
+
+    .contact-card {
+      display: grid;
+      gap: 0.9rem;
+      align-content: start;
+    }
+
+    .form-card {
+      display: grid;
+      gap: 1rem;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02)),
+        radial-gradient(circle at top left, rgba(240, 208, 73, 0.08), transparent 34%);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.8rem;
+    }
+
+    .field {
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .field label {
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      font: inherit;
+      padding: 0.95rem 1rem;
+      outline: none;
+    }
+
+    .field textarea {
+      min-height: 9rem;
+      resize: vertical;
+    }
+
+    .field-full {
+      grid-column: 1 / -1;
+    }
+
+    .checkbox {
+      display: flex;
+      align-items: start;
+      gap: 0.7rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+
+    .checkbox input {
+      margin-top: 0.2rem;
+    }
+
+    .contact-item {
+      padding: 1rem 1.1rem;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .contact-item strong {
+      display: block;
+      margin-top: 0.35rem;
+      font-size: 1.08rem;
+    }
+
+    .footer {
+      padding: 2rem 0 3rem;
+    }
+
+    .footer-bar {
+      padding-top: 1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      animation: revealUp 850ms ease forwards;
+    }
+
+    .delay-1 { animation-delay: 100ms; }
+    .delay-2 { animation-delay: 200ms; }
+    .delay-3 { animation-delay: 300ms; }
+
+    @keyframes revealUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .story-grid,
+      .contact-grid,
+      .feed-grid,
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .section-head,
+      .footer-bar {
+        flex-direction: column;
+        align-items: start;
+      }
+
+      .hero-copy,
+      .story,
+      .contact-copy,
+      .contact-card,
+      .form-card {
+        padding: 1.4rem;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 1.5rem;
+      }
+
+      .hero-stats {
+        grid-template-columns: 1fr;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: clamp(3.4rem, 18vw, 5.4rem);
+      }
+
+      .section h2 {
+        font-size: clamp(2.6rem, 15vw, 4.2rem);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="brand-logo" aria-hidden="true">
+          <svg class="logo-mark" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <path id="logoTopArc" d="M 28 80 A 52 52 0 0 1 132 80"/>
+              <path id="logoBottomArc" d="M 132 80 A 52 52 0 0 1 28 80"/>
+            </defs>
+            <circle class="logo-stroke" cx="80" cy="80" r="48"/>
+            <path class="logo-stroke" d="M42 80a38 38 0 0 1 7-22"/>
+            <path class="logo-stroke" d="M111 58a38 38 0 0 1 7 22"/>
+            <path class="logo-stroke" d="M57 41a38 38 0 0 1 46 0"/>
+            <path class="logo-stroke" d="M49 116a48 48 0 0 1-10-15"/>
+            <path class="logo-stroke" d="M121 101a48 48 0 0 1-10 15"/>
+            <text class="logo-text">
+              <textPath href="#logoTopArc" startOffset="50%" text-anchor="middle">AURUM</textPath>
+            </text>
+            <text class="logo-text">
+              <textPath href="#logoBottomArc" startOffset="50%" text-anchor="middle">SPORT FITNESS</textPath>
+            </text>
+            <path class="logo-a" d="M61 108 80 62 99 108"/>
+            <path class="logo-a" d="M69 90h22"/>
+            <path class="logo-a" d="M61 108h16"/>
+            <path class="logo-a" d="M83 108h16"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong>Aurum Sport</strong>
+          <small>Caravaca de la Cruz</small>
+        </span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#apuntate">Apuntate</a>
+        <a href="#merchandising">Merchandising</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <a class="button button-primary" href="#apuntate">Apuntate ya</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <article class="hero-copy reveal">
+          <span class="eyebrow">Tu gimnasio en Caravaca</span>
+          <h1>El esfuerzo de hoy trae los resultados de manana.</h1>
+          <p>
+            Aurum Sport Fitness es un espacio pensado para entrenar con intensidad, constancia y objetivos claros.
+            Reunimos entrenamiento personalizado, clases variadas y unas instalaciones preparadas para ayudarte a dar
+            un paso más en cada sesión.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#apuntate">Apuntate ya</a>
+            <a class="button button-secondary" href="#contacto">Contactar</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat reveal delay-1">
+              <strong>Personal</strong>
+              <span>Entrenamientos personalizados y seguimiento real.</span>
+            </div>
+            <div class="hero-stat reveal delay-2">
+              <strong>Clases</strong>
+              <span>Variedad para mantener ritmo, tecnica y motivacion.</span>
+            </div>
+            <div class="hero-stat reveal delay-3">
+              <strong>Espacio</strong>
+              <span>Instalaciones amplias y pensadas para rendir.</span>
+            </div>
+          </div>
+        </article>
+
+        <aside class="hero-visual reveal delay-1">
+          <div class="visual-top">
+            <span class="tag">Aurum Sport Fitness</span>
+            <span class="pill">Caravaca · Fuerza · Comunidad</span>
+          </div>
+
+          <div class="visual-card">
+            <span class="kicker">Apuntate ya</span>
+            <h3>Entrena en un entorno que te exige dar mas de ti.</h3>
+            <p>
+              Da igual si vienes a mejorar tu forma física, ganar fuerza o mantener constancia:
+              aquí tienes espacio, acompañamiento y energía para seguir avanzando.
+            </p>
+          </div>
+        </aside>
+      </div>
+
+      <div class="container marquee">
+        <div class="marquee-track">
+          <span>Entrenamientos personalizados</span>
+          <span>Clases variadas</span>
+          <span>Amplias instalaciones</span>
+          <span>Apuntate ya</span>
+          <span>Merchandising</span>
+          <span>Aurum Sport</span>
+          <span>Entrenamientos personalizados</span>
+          <span>Clases variadas</span>
+          <span>Amplias instalaciones</span>
+          <span>Apuntate ya</span>
+          <span>Merchandising</span>
+          <span>Aurum Sport</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Servicios</span>
+            <h2>Lo que encuentras en aurum</h2>
+          </div>
+          <p class="section-intro">
+            Entrenamiento personal, clases variadas y unas instalaciones preparadas para entrenar en serio.
+          </p>
+        </div>
+
+        <div class="feed-grid">
+          <article class="strip reveal" style="background-image: url('https://images.unsplash.com/photo-1549476464-37392f717541?auto=format&fit=crop&w=900&q=80');">
+            <div class="strip-copy">
+              <span class="pill">Entrenamiento personal</span>
+              <h3>Entrenamientos personalizados</h3>
+              <p>Disponemos de entrenadores personales que estarán encantados de ayudarte a ejercitarte, independientemente de la experiencia que tengas en la realización de ejercicios.</p>
+            </div>
+          </article>
+
+          <article class="strip reveal delay-1" style="background-image: url('https://images.unsplash.com/photo-1574680178050-55c6a6a96e0a?auto=format&fit=crop&w=900&q=80');">
+            <div class="strip-copy">
+              <span class="pill">Clases dirigidas</span>
+              <h3>Clases variadas</h3>
+              <p>Tonificar, perder peso, ejercitarte... sea lo que sea que busques, disponemos de una gran variedad de clases para ayudarte a cumplir el propósito que te propongas.</p>
+            </div>
+          </article>
+
+          <article class="strip reveal delay-2" style="background-image: url('https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=900&q=80');">
+            <div class="strip-copy">
+              <span class="pill">Gimnasio</span>
+              <h3>Amplias y modernas instalaciones</h3>
+              <p>Nuestras instalaciones cuentan con todo tipo de equipamiento. Además, contamos con zonas específicas para las distintas actividades a realizar en nuestro gimnasio.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Motivacion</span>
+            <h2>El esfuerzo de hoy trae los resultados de manana</h2>
+          </div>
+          <p class="section-intro">
+            Una idea simple y directa para reforzar disciplina, progreso y constancia en cada entrenamiento.
+          </p>
+        </div>
+
+        <div class="features">
+          <article class="feature reveal">
+            <span class="kicker">01 · Constancia</span>
+            <h3>Tu progreso se construye sesión a sesión</h3>
+            <p>
+              Cada entrenamiento cuenta cuando hay continuidad, disciplina y compromiso con tus objetivos.
+            </p>
+            <div class="feature-list">
+              <span class="pill">Disciplina</span>
+              <span class="pill">Habito</span>
+            </div>
+          </article>
+
+          <article class="feature reveal delay-1">
+            <span class="kicker">02 · Resultados</span>
+            <h3>Entrena con un objetivo claro</h3>
+            <p>
+              Nuestro personal estará encantado en ayudarte si tienes alguna dificultad para realizar las clases o necesitas orientación.
+            </p>
+            <div class="feature-list">
+              <span class="pill">Fuerza</span>
+              <span class="pill">Forma fisica</span>
+            </div>
+          </article>
+
+          <article class="feature reveal delay-2">
+            <span class="kicker">03 · Comunidad</span>
+            <h3>Un gimnasio para entrenar acompañado</h3>
+            <p>
+              El contenido actual también apunta a un entorno en el que te mueves, entrenas y vuelves. Esa sensación queda reforzada.
+            </p>
+            <div class="feature-list">
+              <span class="pill">Clases</span>
+              <span class="pill">Equipo</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apuntate">
+      <div class="container story-grid">
+        <article class="story reveal">
+          <span class="section-label">Apuntate ya</span>
+          <h2>Empieza hoy a entrenar en aurum sport fitness</h2>
+          <p>
+            Un bloque de decisión claro para que el usuario pase del interés a la acción sin perderse entre demasiadas opciones.
+            El foco está en bonos y mensualidades para que la oferta se entienda de un vistazo.
+          </p>
+          <div class="quote">
+            “No dejes para mañana el entrenamiento que puedes empezar hoy.”
+            <strong>Aurum Sport Fitness</strong>
+          </div>
+          <div class="story-actions">
+            <a class="button button-primary" href="https://wa.me/34604437830">Hablar por WhatsApp</a>
+          </div>
+        </article>
+
+        <aside class="story reveal delay-2">
+          <span class="section-label">Cuotas</span>
+          <h3>La oferta actual, mejor presentada</h3>
+          <p>
+            Una tabla de decisiones rápida y legible para comparar opciones y elegir la cuota adecuada.
+          </p>
+          <div class="price-board">
+            <div class="price">
+              <span>Bono de entrada</span>
+              <strong>35€</strong>
+              <span>Bono 8 sesiones</span>
+            </div>
+            <div class="price">
+              <span>Mensualidad</span>
+              <strong>50€</strong>
+              <span>1 mes</span>
+            </div>
+            <div class="price">
+              <span>Trimestre</span>
+              <strong>130€</strong>
+              <span>3 meses</span>
+            </div>
+            <div class="price">
+              <span>Semestre</span>
+              <strong>250€</strong>
+              <span>6 meses</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="merchandising">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Merchandising</span>
+            <h2>Llevate aurum fuera del gimnasio</h2>
+          </div>
+          <p class="section-intro">
+            Una sección propia para dar visibilidad a la marca también fuera del entrenamiento y funcionar como escaparate rápido.
+          </p>
+        </div>
+
+        <div class="features">
+          <article class="feature reveal">
+            <span class="kicker">01 · Ropa</span>
+            <h3>Camisetas y equipacion aurum</h3>
+            <p>
+              La marca también puede vivir fuera del gimnasio con prendas y piezas de entrenamiento ligadas a Aurum Sport Fitness.
+            </p>
+            <div class="feature-list">
+              <span class="pill">Branding</span>
+              <span class="pill">Training wear</span>
+            </div>
+          </article>
+
+          <article class="feature reveal delay-1">
+            <span class="kicker">02 · Accesorios</span>
+            <h3>Complementos para el dia a dia</h3>
+            <p>
+              Botellas, bolsas u otros accesorios que extienden la marca y refuerzan comunidad.
+            </p>
+            <div class="feature-list">
+              <span class="pill">Lifestyle</span>
+              <span class="pill">Comunidad</span>
+            </div>
+          </article>
+
+          <article class="feature reveal delay-2">
+            <span class="kicker">03 · Tienda</span>
+            <h3>Compra online o consulta en el centro</h3>
+            <p>
+              La sección sirve para apoyar la parte de tienda actual y dejar visible que Aurum también vende producto propio desde la web.
+            </p>
+            <div class="feature-list">
+              <span class="pill">Online</span>
+              <span class="pill">En gimnasio</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto">
+      <div class="container contact-grid">
+        <article class="contact-copy reveal">
+          <span class="section-label">Contacto</span>
+          <h2>Tu gimnasio en caravaca</h2>
+          <p>
+            ¿Quieres saber más sobre nuestras clases, horarios o instalaciones? En Aurum Sport Fitness, tu gimnasio en Caravaca,
+            estamos para ayudarte. Escríbenos y da el primer paso hacia tus objetivos de salud, fuerza y bienestar.
+          </p>
+          <div class="contact-actions">
+            <a class="button button-primary" href="https://wa.me/34604437830">WhatsApp</a>
+            <a class="button button-secondary" href="mailto:aurumsportfitness@gmail.com">Email</a>
+          </div>
+        </article>
+
+        <aside class="contact-card reveal delay-1">
+          <div class="contact-item">
+            <span>Telefono</span>
+            <strong>604 43 78 30</strong>
+          </div>
+          <div class="contact-item">
+            <span>Email</span>
+            <strong>aurumsportfitness@gmail.com</strong>
+          </div>
+          <div class="contact-item">
+            <span>Direccion</span>
+            <strong>Plaza del Templete, 5 · 30400 Caravaca de la Cruz, Murcia</strong>
+          </div>
+          <div class="contact-item">
+            <span>Siguenos</span>
+            <strong>Instagram · @aurum.sport</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <article class="form-card reveal">
+          <span class="section-label">Formulario</span>
+          <h2>Escribenos</h2>
+          <form class="form-grid">
+            <div class="field">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" type="text" placeholder="Tu nombre">
+            </div>
+            <div class="field">
+              <label for="correo">Correo electronico</label>
+              <input id="correo" type="email" placeholder="tu@email.com">
+            </div>
+            <div class="field">
+              <label for="telefono">Telefono</label>
+              <input id="telefono" type="tel" placeholder="604 43 78 30">
+            </div>
+            <div class="field field-full">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" placeholder="Cuéntanos qué necesitas"></textarea>
+            </div>
+            <label class="checkbox field-full">
+              <input type="checkbox">
+              <span>He leído y acepto el Aviso Legal y la Política de Privacidad.</span>
+            </label>
+            <div class="field-full">
+              <button class="button button-primary" type="submit">Enviar</button>
+            </div>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bar">
+      <p>Aurum Sport Fitness · Tu gimnasio en Caravaca.</p>
+      <p>Entrenamientos personalizados, clases variadas, merchandising y contacto directo.</p>
+    </div>
+  </footer>
+</body>
+</html>
