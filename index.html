@@ -307,7 +307,7 @@
       grid-template-rows: 1fr auto;
       background:
         linear-gradient(180deg, rgba(11, 11, 11, 0.2), rgba(11, 11, 11, 0.94)),
-        url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80") center/cover;
+        url("./aurum_team.jpg") center 28%/cover;
       position: relative;
     }
 
@@ -502,6 +502,12 @@
       grid-template-columns: 1.05fr 0.95fr;
     }
 
+    .team-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 1rem;
+    }
+
     .story,
     .contact-copy,
     .contact-card,
@@ -513,6 +519,48 @@
       background:
         linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02)),
         radial-gradient(circle at top right, rgba(240, 208, 73, 0.12), transparent 35%);
+    }
+
+    .team-photo,
+    .team-copy {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .team-photo {
+      min-height: 32rem;
+      background:
+        linear-gradient(180deg, rgba(11, 11, 11, 0.16), rgba(11, 11, 11, 0.82)),
+        url("./aurum_team.jpg") center/cover;
+    }
+
+    .team-copy {
+      padding: 1.75rem;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02)),
+        radial-gradient(circle at top left, rgba(240, 208, 73, 0.1), transparent 35%);
+    }
+
+    .team-list {
+      display: grid;
+      gap: 0.9rem;
+      margin-top: 1.2rem;
+    }
+
+    .team-item {
+      padding: 1rem 1.1rem;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .team-item strong {
+      display: block;
+      font-size: 1.02rem;
+      text-transform: uppercase;
+      margin-bottom: 0.35rem;
     }
 
     .quote {
@@ -669,6 +717,7 @@
     @media (max-width: 980px) {
       .hero-grid,
       .story-grid,
+      .team-grid,
       .contact-grid,
       .feed-grid,
       .features {
@@ -683,6 +732,7 @@
 
       .hero-copy,
       .story,
+      .team-copy,
       .contact-copy,
       .contact-card,
       .form-card {
@@ -753,12 +803,12 @@
 
       <nav class="nav-links">
         <a href="#servicios">Servicios</a>
-        <a href="#apuntate">Apuntate</a>
-        <a href="#merchandising">Merchandising</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#apuntate">Cuotas</a>
         <a href="#contacto">Contacto</a>
       </nav>
 
-      <a class="button button-primary" href="#apuntate">Apuntate ya</a>
+      <a class="button button-primary" href="https://wa.me/34604437830">Apuntate ya</a>
     </div>
   </header>
 
@@ -767,7 +817,7 @@
       <div class="container hero-grid">
         <article class="hero-copy reveal">
           <span class="eyebrow">Tu gimnasio en Caravaca</span>
-          <h1>El esfuerzo de hoy trae los resultados de manana.</h1>
+          <h1>El esfuerzo de hoy trae los resultados de mañana.</h1>
           <p>
             Aurum Sport Fitness es un espacio pensado para entrenar con intensidad, constancia y objetivos claros.
             Reunimos entrenamiento personalizado, clases variadas y unas instalaciones preparadas para ayudarte a dar
@@ -775,7 +825,7 @@
           </p>
 
           <div class="hero-actions">
-            <a class="button button-primary" href="#apuntate">Apuntate ya</a>
+            <a class="button button-primary" href="https://wa.me/34604437830">Apuntate ya</a>
             <a class="button button-secondary" href="#contacto">Contactar</a>
           </div>
 
@@ -798,15 +848,15 @@
         <aside class="hero-visual reveal delay-1">
           <div class="visual-top">
             <span class="tag">Aurum Sport Fitness</span>
-            <span class="pill">Caravaca · Fuerza · Comunidad</span>
+            <span class="pill">Caravaca · Deporte · Comunidad</span>
           </div>
 
           <div class="visual-card">
-            <span class="kicker">Apuntate ya</span>
-            <h3>Entrena en un entorno que te exige dar mas de ti.</h3>
+            <span class="kicker">Equipo Aurum</span>
+            <h3>Un gimnasio con identidad, equipo y comunidad real.</h3>
             <p>
-              Da igual si vienes a mejorar tu forma física, ganar fuerza o mantener constancia:
-              aquí tienes espacio, acompañamiento y energía para seguir avanzando.
+              La imagen del equipo dentro del centro refuerza justo lo que la marca transmite:
+              cercanía, trabajo serio y una comunidad que entrena unida.
             </p>
           </div>
         </aside>
@@ -875,7 +925,7 @@
         <div class="section-head">
           <div>
             <span class="section-label">Motivacion</span>
-            <h2>El esfuerzo de hoy trae los resultados de manana</h2>
+            <h2>El esfuerzo de hoy trae los resultados de mañana</h2>
           </div>
           <p class="section-intro">
             Una idea simple y directa para reforzar disciplina, progreso y constancia en cada entrenamiento.
@@ -919,6 +969,40 @@
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="equipo">
+      <div class="container team-grid">
+        <article class="team-photo reveal"></article>
+
+        <aside class="team-copy reveal delay-1">
+          <span class="section-label">El equipo</span>
+          <h2>Entrenadores cualificados para ayudarte a mejorar</h2>
+          <p>
+            En Aurum Sport Fitness trabajamos con un equipo de entrenadores cualificados que acompaña de forma cercana
+            y profesional a cada persona, independientemente de su punto de partida.
+          </p>
+          <p>
+            El objetivo no es solo que entrenes, sino que entrenes mejor: con técnica, seguridad, seguimiento y una
+            planificación adaptada a lo que quieres conseguir.
+          </p>
+
+          <div class="team-list">
+            <div class="team-item">
+              <strong>Seguimiento personal</strong>
+              <span>Orientación continua para que sepas cómo entrenar y cómo progresar.</span>
+            </div>
+            <div class="team-item">
+              <strong>Tecnica y seguridad</strong>
+              <span>Corrección de ejercicios y apoyo constante para entrenar con confianza.</span>
+            </div>
+            <div class="team-item">
+              <strong>Experiencia real</strong>
+              <span>Un equipo implicado en el día a día del centro y preparado para sacar lo mejor de cada alumno.</span>
+            </div>
+          </div>
+        </aside>
       </div>
     </section>
 
@@ -969,58 +1053,6 @@
             </div>
           </div>
         </aside>
-      </div>
-    </section>
-
-    <section class="section" id="merchandising">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-label">Merchandising</span>
-            <h2>Llevate aurum fuera del gimnasio</h2>
-          </div>
-          <p class="section-intro">
-            Una sección propia para dar visibilidad a la marca también fuera del entrenamiento y funcionar como escaparate rápido.
-          </p>
-        </div>
-
-        <div class="features">
-          <article class="feature reveal">
-            <span class="kicker">01 · Ropa</span>
-            <h3>Camisetas y equipacion aurum</h3>
-            <p>
-              La marca también puede vivir fuera del gimnasio con prendas y piezas de entrenamiento ligadas a Aurum Sport Fitness.
-            </p>
-            <div class="feature-list">
-              <span class="pill">Branding</span>
-              <span class="pill">Training wear</span>
-            </div>
-          </article>
-
-          <article class="feature reveal delay-1">
-            <span class="kicker">02 · Accesorios</span>
-            <h3>Complementos para el dia a dia</h3>
-            <p>
-              Botellas, bolsas u otros accesorios que extienden la marca y refuerzan comunidad.
-            </p>
-            <div class="feature-list">
-              <span class="pill">Lifestyle</span>
-              <span class="pill">Comunidad</span>
-            </div>
-          </article>
-
-          <article class="feature reveal delay-2">
-            <span class="kicker">03 · Tienda</span>
-            <h3>Compra online o consulta en el centro</h3>
-            <p>
-              La sección sirve para apoyar la parte de tienda actual y dejar visible que Aurum también vende producto propio desde la web.
-            </p>
-            <div class="feature-list">
-              <span class="pill">Online</span>
-              <span class="pill">En gimnasio</span>
-            </div>
-          </article>
-        </div>
       </div>
     </section>
 
